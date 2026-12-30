@@ -1,0 +1,6 @@
+Esse é o driver da impressora e do scanner da HP J4660 para Windows 11 
+Para instalar, abrir o PowerShell como administrador, e rodar o comando
+
+pnputil /add-driver "C:\Backup_HP_J4660\*.inf" /subdirs /install
+
+OBS esse "C:\Backup_HP_J4660" é o caminho onde esses arquivos devem estar
